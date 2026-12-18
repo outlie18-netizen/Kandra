@@ -23,18 +23,25 @@
   "devices_feature": false,
   "local_models_feature": true,
   "local_models_backends": [],
-  "engine": "claude-code",
+  "engine": "maxxing-code",
   "engines": {
     "opencode": {
       "model": "deepinfra/nvidia/NVIDIA-Nemotron-3.5-Super-VL",
       "favorites": [
         "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-      ]
+      ],
+      "small_model": "deepinfra/nvidia/NVIDIA-Nemotron-3.5-Super-VL"
+    },
+    "maxxing-code": {
+      "model": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
     }
   },
   "providers": {
     "nvidia": {
       "key": "NVIDIA_API_KEY"
+    },
+    "openrouter": {
+      "key": "OPENROUTER_API_KEY"
     }
   },
   "maxxing_mode": false,

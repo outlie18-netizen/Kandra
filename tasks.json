@@ -1,1 +1,25 @@
-{"version": 1, "projects": [], "tasks": []}
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "p_d087",
+      "name": "creator",
+      "color": "clay",
+      "workspace": "creator"
+    },
+    {
+      "id": "p_2be4",
+      "name": "general",
+      "color": "blue",
+      "workspace": "general"
+    },
+    {
+      "id": "p_d63b",
+      "name": "system",
+      "color": "violet",
+      "hidden": true,
+      "workspace": "system"
+    }
+  ],
+  "tasks": []
+}
