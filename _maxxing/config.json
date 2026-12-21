@@ -70,7 +70,8 @@
       "tasks.json",
       "projects/*/topics/*/accounts.md",
       "extensions/**",
-      ".claude/skills/**"
+      ".claude/skills/**",
+      "projects/jarvis/topics/main/brain/**"
     ]
   }
 }
